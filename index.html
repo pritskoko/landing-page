@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>48-Hour Sales Page + Checkout — [YOUR NAME]</title>
+  <style>
+    :root{--accent:#0b67ff;--bg:#f7f9fc;--card:#ffffff;--muted:#666;}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;margin:0;background:var(--bg);color:#111;}
+    .wrap{max-width:900px;margin:36px auto;padding:24px;}
+    header{display:flex;align-items:center;gap:16px;}
+    header img{width:72px;height:72px;object-fit:contain;border-radius:8px;}
+    h1{margin:10px 0;font-size:28px;}
+    .hero{background:var(--card);padding:26px;border-radius:12px;box-shadow:0 6px 18px rgba(20,40,60,0.06);}
+    .grid{display:grid;grid-template-columns:1fr 320px;gap:18px;align-items:start;}
+    .benefits li{margin:10px 0;color:var(--muted);}
+    .price{font-size:22px;margin:10px 0;color:var(--accent);font-weight:600;}
+    .btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;}
+    .secondary{display:inline-block;border:1px solid #e3e8f0;padding:10px 14px;border-radius:10px;text-decoration:none;color:#111;background:#fff;margin-left:8px;}
+    footer{margin-top:18px;color:var(--muted);font-size:14px;}
+    .card{background:#fff;padding:18px;border-radius:10px;box-shadow:0 6px 18px rgba(20,40,60,0.04);}
+    @media(max-width:880px){.grid{grid-template-columns:1fr;}header img{width:56px;height:56px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <img src="BRAND_LOGO_URL" alt="logo" onerror="this.style.display='none'"/>
+      <div>
+        <div style="font-size:13px;color:var(--muted)">By <strong>YOUR_NAME</strong></div>
+        <h1>Get a live sales page + checkout in <strong>48 hours</strong></h1>
+        <div style="color:var(--muted)">Mobile-ready landing page, payment integration, and a 5-email follow-up sequence — launched fast so you can take orders tonight.</div>
+      </div>
+    </header>
+
+    <section class="hero" style="margin-top:18px">
+      <div class="grid">
+        <div>
+          <ul class="benefits">
+            <li>✔ Live, hosted landing page with PayPal or Stripe checkout (tested)</li>
+            <li>✔ Conversion-focused copy (AI-assisted) and mobile-first layout</li>
+            <li>✔ 5-email customer follow-up sequence (ready to send)</li>
+            <li>✔ 48-hour delivery, 1 free revision, hand-off video</li>
+          </ul>
+
+          <div class="price">$997 — Full package</div>
+          <div style="margin-bottom:12px;color:var(--muted)">Prefer to try a smaller option? Template setup $197 • Page + checkout $497</div>
+
+          <a class="btn" href="PAYPAL_ME_LINK" target="_blank" rel="noopener">Pay $500 deposit (PayPal)</a>
+          <a class="secondary" href="CALENDLY_LINK" target="_blank" rel="noopener">Book 15-min audit</a>
+
+          <div style="margin-top:18px;font-size:14px;color:var(--muted)">
+            <strong>How it works</strong>
+            <ol style="padding-left:18px;margin:8px 0;color:var(--muted)">
+              <li>Book a quick 15-min audit or pay deposit to claim a slot.</li>
+              <li>I build the page, connect checkout, and test purchases.</li>
+              <li>You review; I implement one revision and hand over files + video.</li>
+            </ol>
+          </div>
+        </div>
+
+        <div>
+          <div class="card">
+            <h3 style="margin:6px 0">What you get</h3>
+            <ul style="padding-left:18px;color:var(--muted)">
+              <li>Live URL & hosting (GitHub/Netlify) or files delivered</li>
+              <li>PayPal/Stripe checkout set up</li>
+              <li>5 ready-to-send emails (Gmail templates)</li>
+              <li>1 short Loom handoff video</li>
+            </ul>
+
+            <div style="margin-top:12px">
+              <strong>Limited slots</strong>
+              <div style="color:var(--muted);font-size:13px">I only take 2 premium builds per 48-hour window to ensure quality.</div>
+            </div>
+
+            <div style="margin-top:14px">
+              <a class="btn" href="CALENDLY_LINK" target="_blank" rel="noopener">Book my slot</a>
+            </div>
+
+            <div style="margin-top:12px;font-size:13px;color:var(--muted)">
+              <strong>Contact</strong><br/>
+              YOUR_NAME • <a href="mailto:you@example.com">you@example.com</a>
+            </div>
+          </div>
+
+          <div style="margin-top:12px;font-size:13px;color:var(--muted)">
+            <strong>Refund promise</strong><br/>
+            If you don’t have a working live page within 48 hours I won’t charge. (Minor custom requests may extend delivery.)
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>© <span id="year"></span> YOUR_NAME — Built for speed. Replace this page with your brand assets after delivery.</div>
+    </footer>
+  </div>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
